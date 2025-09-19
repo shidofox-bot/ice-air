@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICE AIR | Best & Fastest AC Repair & Installation</title>
+  <style>
+    /* Global Styles */
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #e6f7ff; /* Sky Blue Background */
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #003399; /* Royal Blue */
+      color: white;
+      text-align: center;
+      padding: 20px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+
+    .hero img {
+      width: 100%;
+      max-width: 800px;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .tagline {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #003399;
+      margin: 10px 0;
+    }
+
+    .contact-info {
+      font-size: 1.2rem;
+      margin-top: 20px;
+      color: #003399;
+    }
+
+    .social-links {
+      margin-top: 15px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .social-links a {
+      color: #003399;
+      text-decoration: none;
+      font-size: 1.2rem;
+    }
+
+    .social-links a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: #003399;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .hero {
+        padding: 20px;
+      }
+      .hero img {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>ICE AIR</h1>
+    <p>Professional AC Repair & Installation Services</p>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+    <section class="hero">
+      <img src="https://i.imgur.com/5tZkxKv.jpg" alt="AC Technician Installing Air Conditioner" />
+      <div class="tagline">The Best and the Fastest Service</div>
+      <div class="contact-info">
+        <p><strong>Call Us Now:</strong> <a href="tel:+966557492367">055 749 2367</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/966557492367" target="_blank">Click to Chat</a></p>
+        <p><strong>Instagram:</strong> <a href="https://instagram.com/ice_air_0o" target="_blank">@ice_air_0o</a></p>
+      </div>
+      <div class="social-links">
+        <a href="https://wa.me/966557492367" target="_blank">📱 WhatsApp</a>
+        <a href="https://instagram.com/ice_air_0o" target="_blank">📸 Instagram</a>
+      </div>
+    </section>
+
+    <!-- Second Image Section -->
+    <section class="hero">
+      <img src="https://i.imgur.com/7JQrYbV.jpg" alt="AC Technician Servicing Air Conditioner" />
+      <div class="tagline">Trusted, Fast, and Reliable</div>
+      <p>We provide expert AC installation, maintenance, and repair services with top-quality parts and skilled technicians.</p>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 ICE AIR. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
